@@ -1873,7 +1873,7 @@
   "observacoes": "Título: Critério de reajuste do saldo devedor das cédulas de crédito rural, no mês de março de 1990, nos quais prevista a indexação aos índices da caderneta de poupança.\nRelator: MIN. ALEXANDRE DE MORAES\nRepercussão geral apreciada em: 10/02/2024\nAssuntos: 12946-DIREITO PROCESSUAL CIVIL E DO TRABALHO | Processo Coletivo | Ação Civil Pública\n4964-DIREITO CIVIL | Obrigações | Espécies de Títulos de Crédito | Cédula de Crédito Rural\n14861-DIREITO PROCESSUAL CIVIL E DO TRABALHO | Liquidação / Cumprimento / Execução | Valor da Execução / Cálculo / Atualização | Correção Monetária | Inclusão de Expurgos Inflacionários\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "origem": "STF — repercussão geral",
   "pertinencia": "Selecionado na planilha inicial",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -1881,7 +1881,7 @@
   "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=6674122&numeroProcesso=1445162&classeProcesso=RE&numeroTema=1290",
   "processos": "RE 1445162",
   "anotacaoManual": "",
-  "atualizadoEm": "2026-11-30T22:23:35.609Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "repercussaoGeral": "10/02/2024",
   "dataDaTese": "",
   "suspensaoNacionalDesde": "08/03/2024"
@@ -1909,8 +1909,7 @@
   "repercussaoGeral": "22/02/2025",
   "dataDaTese": "22/02/2025",
   "boletim": "Informativo Semanal NUGEPNAC 35 (27/10/2025 a 01/11/2025)",
-  "boletimUrl": "https://www.tjmg.jus.br/data/files/74/30/93/06/7FA4A910FE6FB3A90D08CCA8/Informativo%20Semanal%20Nugepnac%20-%2035%20_27-10-2025%20a%2001-11-2025_.pdf",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "boletimUrl": "https://www.tjmg.jus.br/data/files/74/30/93/06/7FA4A910FE6FB3A90D08CCA8/Informativo%20Semanal%20Nugepnac%20-%2035%20_27-10-2025%20a%2001-11-2025_.pdf"
  },
  {
   "id": "STF-TEMA-1420",
@@ -2733,8 +2732,7 @@
   "anotacaoManual": "",
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "repercussaoGeral": "27/11/2024",
-  "dataDaTese": "27/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "27/11/2024"
  },
  {
   "id": "STF-TEMA-1471",
@@ -63014,7 +63012,7 @@
   "questao": "Recurso extraordinário em que se discute, à luz dos arts. 29, V e VI, 37, X, e 39, §4º, da Constituição Federal a constitucionalidade das Leis 3.056/2019 e 3.114/2020 do Município de Pontal/SP, que preveem revisão geral anual do subsídio mensal do Prefeito e do Vice-Prefeito, considerando-se os princípios da moralidade administrativa, da anterioridade da legislatura e da inalterabilidade do subsídio durante o mandato eletivo.",
   "area": "Fazenda Pública",
   "situacao": "Acórdão de Repercussão Geral publicado — Há repercussão geral",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -63024,7 +63022,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Constitucionalidade de lei municipal que preveja revisão geral anual do subsídio de agentes políticos na mesma legislatura.\nRelator: MIN. ANDRÉ MENDONÇA\nRepercussão geral apreciada em: 17/12/2021\nAssuntos: 10645-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Controle de Constitucionalidade\n10203-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Agentes Políticos | Prefeito | Remuneração\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "RE 1344400",
-  "atualizadoEm": "2026-11-30T02:38:10.208Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "anotacaoManual": "",
   "repercussaoGeral": "17/12/2021",
   "dataDaTese": "",
@@ -63155,7 +63153,7 @@
   "questao": "Recurso extraordinário em que se discute, à luz dos artigos 1º, IV, 5º, XIII, XXII, XXXV e LV, 146, III, a, 150, I, II, IV e V, 155, III, e 170, parágrafo único, da Constituição Federal, se a Lei 13.296/2008 do Estado de São Paulo, questionada na ADI 4.376, Rel. Min. Gilmar Mendes, pode submeter locadora de veículos ao recolhimento de IPVA relativo aos automóveis colocados para locação naquele Estado, mesmo que a empresa seja sediada em outro Estado da federação, onde realiza o registro de toda sua frota e recolhe referido tributo, bem como submeter seus clientes locatários como responsáveis solidários da obrigação tributária. Ademais, questiona-se a proporcionalidade e vedação ao confisco na seara tributária, pela imposição de multa tributária de 100% (cem por cento) após a inscrição do débito em dívida ativa.",
   "area": "Fazenda Pública",
   "situacao": "Acórdão de Repercussão Geral publicado — Há repercussão geral",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -63165,7 +63163,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Constitucionalidade da cobrança do Imposto sobre a Propriedade de Veículos Automotores (IPVA) por Estado diverso da sede de empresa locadora de veículos, quando esta possuir filial em outro estado, onde igualmente exerce atividades comerciais (distinção do Tema 708, RE 1.016.605).\nRelator: MIN. ANDRÉ MENDONÇA\nRepercussão geral apreciada em: 18/02/2022\nAssuntos: 5953-DIREITO TRIBUTÁRIO | Impostos | IPVA - Imposto Sobre Propriedade de Veículos Automotores\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "ARE 1357421",
-  "atualizadoEm": "2026-11-30T02:38:10.208Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "anotacaoManual": "",
   "repercussaoGeral": "18/02/2022",
   "dataDaTese": "",
@@ -63179,7 +63177,7 @@
   "questao": "Recurso extraordinário em que se discute, à luz do artigo 37, § 5º, da Constituição Federal, a prescritibilidade dos atos de improbidade administrativa imputados à recorrente, por alegada conduta negligente na condução dos processos judiciais em que atuava como representante contratada do INSS, sem demonstração do elemento subjetivo dolo (Temas 666, 897 e 899 do STF). Delimita-se a temática de repercussão geral em definir se as novidades inseridas na Lei de Improbidade Administrativa (Lei 8.429/1992, com as alterações dadas pela Lei 14.230/2021) devem retroagir para beneficiar aqueles que porventura tenham cometido atos de improbidade administrativa na modalidade culposa, inclusive quanto ao prazo de prescrição para as ações de ressarcimento.",
   "area": "Fazenda Pública",
   "situacao": "Trânsito em Julgado — Há repercussão geral",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -63189,7 +63187,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Definição de eventual (IR)RETROATIVIDADE das disposições da Lei 14.230/2021, em especial, em relação: (I) A necessidade da presença do elemento subjetivo – dolo – para a configuração do ato de improbidade administrativa, inclusive no artigo 10 da LIA; e (II) A aplicação dos novos prazos de prescrição geral e intercorrente.\nRelator: MIN. ALEXANDRE DE MORAES\nRepercussão geral apreciada em: 25/02/2022\nData da tese: 18/08/2022\nAssuntos: 5632-DIREITO CIVIL | Fatos Jurídicos | Prescrição e Decadência\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "ARE 843989",
-  "atualizadoEm": "2026-11-30T02:38:10.208Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "anotacaoManual": "",
   "repercussaoGeral": "25/02/2022",
   "dataDaTese": "18/08/2022"
@@ -63409,7 +63407,7 @@
   "questao": "Recurso extraordinário em que se discute, à luz dos artigos 201, § 1º, e 202, II, da Constituição Federal, a possibilidade de concessão de aposentadoria especial, pelo Regime Geral de Previdência Social (RGPS), ao vigilante que comprove exposição a atividade nociva com risco à integridade física do segurado, considerando-se o disposto no artigo 201, § 1º, da Constituição Federal e as alterações promovidas pela Emenda Constitucional 103/2019.",
   "area": "Fazenda Pública",
   "situacao": "Acórdão de mérito publicado — Há repercussão geral",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -63419,7 +63417,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Reconhecimento da atividade de vigilante como especial, com fundamento na exposição ao perigo, seja em período anterior ou posterior à promulgação da Emenda Constitucional 103/2019.\nRelator: MIN. NUNES MARQUES\nRepercussão geral apreciada em: 15/04/2022\nData da tese: 18/02/2026\nAssuntos: 6100-DIREITO PREVIDENCIÁRIO | Benefícios em Espécie | Aposentadoria Especial (Art. 57/8)\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "RE 1368225",
-  "atualizadoEm": "2026-11-30T02:38:10.208Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "anotacaoManual": "",
   "repercussaoGeral": "15/04/2022",
   "dataDaTese": "18/02/2026",
@@ -63945,7 +63943,7 @@
   "questao": "Recurso extraordinário em que se discute, à luz dos artigos 5º, II, LIV e LV, 97 e 170 da Constituição Federal, acerca da possibilidade da inclusão, no polo passivo de execução trabalhista, de pessoa jurídica reconhecida como do grupo econômico, sem ter participado da fase de conhecimento, em alegado afastamento do artigo 513, § 5º, do CPC, em violação à Súmula Vinculante 10, e, ainda, independente de instauração de incidente de desconsideração da personalidade jurídica (artigos 133 a 137 e 795, § 4º, do CPC).",
   "area": "Transversal / a conferir",
   "situacao": "Acórdão de mérito publicado — Há repercussão geral",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -63955,7 +63953,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Possibilidade de inclusão no polo passivo da lide, na fase de execução trabalhista, de empresa integrante de grupo econômico que não participou do processo de conhecimento.\nRelator: MIN. DIAS TOFFOLI\nRepercussão geral apreciada em: 09/09/2022\nData da tese: 13/10/2025\nAssuntos: 5356-DIREITO DO TRABALHO | Responsabilidade Solidária / Subsidiária | Grupo Econômico\n9148-DIREITO PROCESSUAL CIVIL E DO TRABALHO | Liquidação / Cumprimento / Execução\n12974-DIREITO PROCESSUAL CIVIL E DO TRABALHO | Liquidação / Cumprimento / Execução | Desconsideração da Personalidade Jurídica\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "RE 1387795",
-  "atualizadoEm": "2026-11-30T22:23:35.609Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "anotacaoManual": "",
   "repercussaoGeral": "09/09/2022",
   "dataDaTese": "13/10/2025",
@@ -63994,7 +63992,7 @@
   "questao": "Recurso extraordinário em que se discute, à luz dos artigos 23, II, 109, I, 196, 197 e 198, I, da Constituição Federal, a obrigatoriedade de a União constar do polo passivo de lide que verse sobre a obtenção de medicamento ou tratamento não incorporado nas políticas públicas do SUS, embora registrado pela Anvisa.",
   "area": "Fazenda Pública",
   "situacao": "Trânsito em Julgado — Há repercussão geral",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -64004,7 +64002,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Legitimidade passiva da União e competência da Justiça Federal, nas demandas que versem sobre fornecimento de medicamentos registrados na Agência Nacional de Vigilância Sanitária - ANVISA, mas não padronizados no Sistema Único de Saúde – SUS.Anotações NUGEP\nTese de Repercussão Geral alterada de acordo com a Certidão de Julgamento da Sessão Extraordinária de 19/02/2026.\nRelator: MIN. GILMAR MENDES\nRepercussão geral apreciada em: 09/09/2022\nData da tese: 16/09/2024\nAssuntos: 11884-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Serviços | Saúde | Fornecimento de Medicamentos\n8829-DIREITO PROCESSUAL CIVIL E DO TRABALHO | Jurisdição e Competência | Competência\n14067-DIREITO PROCESSUAL CIVIL E DO TRABALHO | Formação, Suspensão e Extinção do Processo | Condições da Ação | Legitimidade Ativa e Passiva\n9991-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Responsabilidade da Administração\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "RE 1366243",
-  "atualizadoEm": "2026-11-30T22:23:35.609Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "anotacaoManual": "",
   "repercussaoGeral": "09/09/2022",
   "dataDaTese": "16/09/2024",
@@ -64412,7 +64410,7 @@
   "questao": "Recurso extraordinário em que se discute, à luz dos artigos 5º, II, 37, caput, e 170 da Constituição Federal, a definição dos contornos e limites da função normativa exercida pelas agências reguladoras, notadamente a iniciativa da Agência Nacional de Vigilância Sanitária (ANVISA) de proibir a importação e a comercialização no Brasil de produtos fumígenos derivados do tabaco que contenham as substâncias ou compostos que ela define como aditivos, conforme o previsto na Resolução da Diretoria Colegiada (RDC) nº 14/2012, considerado o julgamento da ADI 4.874/DF sem efeitos vinculantes.",
   "area": "Fazenda Pública",
   "situacao": "Acórdão de Repercussão Geral publicado — Há repercussão geral",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -64422,7 +64420,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Competência da Agência Nacional de Vigilância Sanitária – ANVISA para editar normas sobre a restrição de importação e comercialização de cigarros, especificamente as contidas na Resolução da Diretoria Colegiada (RDC) nº 14/2012, no que proíbe o uso de certos aditivos.\nRelator: MIN. DIAS TOFFOLI\nRepercussão geral apreciada em: 03/06/2023\nAssuntos: 10001-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Atos Administrativos | Licenças | Comercialização sem Restrições de Produtos Industrializados\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "ARE 1348238",
-  "atualizadoEm": "2026-11-30T22:23:35.609Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "anotacaoManual": "",
   "repercussaoGeral": "03/06/2023",
   "dataDaTese": "",
@@ -64597,7 +64595,7 @@
   "questao": "Recurso extraordinário em que se discute, à luz dos artigos 5º, LIII, e 93, IX, da Constituição Federal, entendimento do Tribunal de origem de que (i) a omissão de doação de recursos a companhas eleitorais (caixa dois), tipificada como crime eleitoral no art. 350 da Lei 4.737/1965, possa também ser objeto de investigação sobre a existência de eventual ato ímprobo do agente público, quando praticado no exercício do cargo e para beneficiar o doador (Lei 8.429/1992, na redação da Lei 14.230/2021); e (ii) havendo indícios da prática de atos de improbidade administrativa, seria competente a Justiça estadual, e não a eleitoral, para processar e julgar a lide ajuizada, no caso, pelo Ministério Público.",
   "area": "Fazenda Pública",
   "situacao": "Trânsito em Julgado — Há repercussão geral",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -64607,7 +64605,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Crime eleitoral e improbidade administrativa: (I) a possibilidade de dupla responsabilização por crime eleitoral – “caixa dois” – (art. 350 do Código Eleitoral) e ato de improbidade administrativa (Lei 8.429/1992); (II) Justiça competente para julgar ação de improbidade administrativa por ato que também configure crime eleitoral. Art. 350 da Lei 4.737/1965.\nRelator: MIN. ALEXANDRE DE MORAES\nRepercussão geral apreciada em: 15/08/2023\nData da tese: 09/02/2026\nAssuntos: 10013-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Atos Administrativos | Improbidade Administrativa | Enriquecimento ilícito\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "ARE 1428742",
-  "atualizadoEm": "2026-11-30T22:23:35.609Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "anotacaoManual": "",
   "repercussaoGeral": "15/08/2023",
   "dataDaTese": "09/02/2026",
@@ -64862,7 +64860,7 @@
   "questao": "Recurso extraordinário em que se discute, à luz dos artigos 2º, 60, § 4º, 201, da Constituição Federal e do artigo 23, § 6º, da Emenda Constitucional 103/2019, se a retirada da criança e do adolescente sob guarda do rol de beneficiários, na qualidade de dependentes do segurado do Regime Geral de Previdência Social, violou os princípios da igualdade, proibição do retrocesso e da proteção integral das crianças e dos adolescentes.",
   "area": "Fazenda Pública",
   "situacao": "Acórdão de Repercussão Geral publicado — Há repercussão geral",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -64872,7 +64870,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Exclusão da criança e do adolescente sob guarda do rol de beneficiários, na condição de dependentes, do segurado do Regime Geral de Previdência Social, implementada pelo art. 23 da Emenda Constitucional nº 103/2019.\nRelator: MIN. ANDRÉ MENDONÇA\nRepercussão geral apreciada em: 18/09/2023\nAssuntos: 14820-DIREITO PREVIDENCIÁRIO | Benefícios em Espécie | Pensão por Morte (Art. 74/9) | Urbana (Pensão por Morte (Art. 74/9)) | Menor sob Guarda\n10645-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Controle de Constitucionalidade\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "RE 1442021",
-  "atualizadoEm": "2026-11-30T22:23:35.609Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "anotacaoManual": "",
   "repercussaoGeral": "18/09/2023",
   "dataDaTese": "",
@@ -65442,7 +65440,7 @@
   "questao": "Recurso extraordinário em que se discute, à luz do artigo 150, VI, “a”, da Constituição Federal, se o arrendamento de bem imóvel da União para concessionária de serviço público de transporte ferroviário afasta a imunidade tributária recíproca, com a consequente incidência de IPTU sobre o imóvel afetado à prestação do serviço.",
   "area": "Fazenda Pública",
   "situacao": "Acórdão de Repercussão Geral publicado — Há repercussão geral",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -65452,7 +65450,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Imunidade tributária recíproca sobre bens afetados à concessão de serviço público.\nRelator: MIN. ANDRÉ MENDONÇA\nRepercussão geral apreciada em: 09/04/2024\nAssuntos: 5952-DIREITO TRIBUTÁRIO | Impostos | IPTU/ Imposto Predial e Territorial Urbano\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "RE 1479602",
-  "atualizadoEm": "2026-11-30T22:23:35.609Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "anotacaoManual": "",
   "repercussaoGeral": "09/04/2024",
   "dataDaTese": "",
@@ -65874,8 +65872,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "24/08/2024",
-  "dataDaTese": "24/08/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "24/08/2024"
  },
  {
   "id": "STF-TEMA-1318",
@@ -65898,8 +65895,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "24/08/2024",
-  "dataDaTese": "24/08/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "24/08/2024"
  },
  {
   "id": "STF-TEMA-1319",
@@ -65922,8 +65918,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "07/09/2024",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1320",
@@ -65946,8 +65941,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "14/09/2024",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1321",
@@ -65970,8 +65964,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "14/09/2024",
-  "dataDaTese": "14/09/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "14/09/2024"
  },
  {
   "id": "STF-TEMA-1322",
@@ -65994,8 +65987,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "10/09/2024",
-  "dataDaTese": "10/09/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "10/09/2024"
  },
  {
   "id": "STF-TEMA-1323",
@@ -66018,8 +66010,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "28/09/2024",
-  "dataDaTese": "28/09/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "28/09/2024"
  },
  {
   "id": "STF-TEMA-1324",
@@ -66042,8 +66033,7 @@
   "atualizadoEm": "2026-11-27T18:51:50.783Z",
   "anotacaoManual": "",
   "repercussaoGeral": "28/09/2024",
-  "dataDaTese": "26/11/2026",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "26/11/2026"
  },
  {
   "id": "STF-TEMA-1325",
@@ -66066,8 +66056,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "28/09/2024",
-  "dataDaTese": "28/09/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "28/09/2024"
  },
  {
   "id": "STF-TEMA-1326",
@@ -66090,8 +66079,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "05/10/2024",
-  "dataDaTese": "05/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "05/10/2024"
  },
  {
   "id": "STF-TEMA-1327",
@@ -66114,8 +66102,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "05/10/2024",
-  "dataDaTese": "05/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "05/10/2024"
  },
  {
   "id": "STF-TEMA-1328",
@@ -66138,8 +66125,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "05/10/2024",
-  "dataDaTese": "05/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "05/10/2024"
  },
  {
   "id": "STF-TEMA-1329",
@@ -66149,7 +66135,7 @@
   "questao": "Recurso extraordinário em que se discute à luz do artigo 5º; XXXVI, da Constituição Federal e dos artigos 3º; e 17 da Emenda Constitucional nº 103/2019 a possibilidade de recolhimento de contribuição previdenciária após a edição da EC nº 103/2019 para enquadramento na regra de transição prevista no art. 17, que exige tempo mínimo de contribuição até a data de entrada em vigor da Emenda.",
   "area": "Fazenda Pública",
   "situacao": "Acórdão de Repercussão Geral publicado — Há repercussão geral",
-  "suspensao": "O STF assinala determinação de suspensão nacional para este tema, na lista de temas de repercussão geral (art. 1.035, § 5º, do CPC). A marca não informa a data nem as exceções: confira o andamento do leading case antes de aplicar a um processo.",
+  "suspensao": "",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
@@ -66159,12 +66145,11 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Possibilidade de complementação de contribuição previdenciária para enquadramento em regra de transição prevista no art. 17 da Emenda Constitucional nº 103/2019.\nRelator: MIN. ALEXANDRE DE MORAES\nRepercussão geral apreciada em: 05/10/2024\nAssuntos: 6118-DIREITO PREVIDENCIÁRIO | Benefícios em Espécie | Aposentadoria por Tempo de Contribuição (Art. 55/6)\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "RE 1508285",
-  "atualizadoEm": "2026-11-30T22:23:35.609Z",
+  "atualizadoEm": "2026-12-02T06:49:54.398Z",
   "anotacaoManual": "",
   "repercussaoGeral": "05/10/2024",
   "dataDaTese": "",
-  "suspensaoNacionalDesde": "19/03/2025",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "suspensaoNacionalDesde": "19/03/2025"
  },
  {
   "id": "STF-TEMA-1330",
@@ -66187,8 +66172,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "05/10/2024",
-  "dataDaTese": "05/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "05/10/2024"
  },
  {
   "id": "STF-TEMA-1331",
@@ -66211,8 +66195,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "12/10/2024",
-  "dataDaTese": "12/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "12/10/2024"
  },
  {
   "id": "STF-TEMA-1332",
@@ -66235,8 +66218,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "12/10/2024",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1333",
@@ -66259,8 +66241,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "12/10/2024",
-  "dataDaTese": "12/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "12/10/2024"
  },
  {
   "id": "STF-TEMA-1334",
@@ -66283,8 +66264,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "12/10/2024",
-  "dataDaTese": "12/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "12/10/2024"
  },
  {
   "id": "STF-TEMA-1335",
@@ -66307,8 +66287,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "12/10/2024",
-  "dataDaTese": "12/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "12/10/2024"
  },
  {
   "id": "STF-TEMA-1336",
@@ -66331,8 +66310,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "12/10/2024",
-  "dataDaTese": "12/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "12/10/2024"
  },
  {
   "id": "STF-TEMA-1337",
@@ -66357,8 +66335,7 @@
   "repercussaoGeral": "19/10/2024",
   "dataDaTese": "19/10/2024",
   "boletim": "Informativo Semanal NUGEPNAC 09 (23/03/2026 a 28/03/2026)",
-  "boletimUrl": "https://www.tjmg.jus.br/data/files/17/72/AD/93/3104D910C16320D99128CCA8/Informativo%20Semanal%20Nugepnac%20-%2009%20_23-03-2026%20a%2028-03-2026_.pdf",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "boletimUrl": "https://www.tjmg.jus.br/data/files/17/72/AD/93/3104D910C16320D99128CCA8/Informativo%20Semanal%20Nugepnac%20-%2009%20_23-03-2026%20a%2028-03-2026_.pdf"
  },
  {
   "id": "STF-TEMA-1338",
@@ -66381,8 +66358,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "19/10/2024",
-  "dataDaTese": "19/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "19/10/2024"
  },
  {
   "id": "STF-TEMA-1339",
@@ -66405,8 +66381,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "19/10/2024",
-  "dataDaTese": "19/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "19/10/2024"
  },
  {
   "id": "STF-TEMA-1340",
@@ -66429,8 +66404,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "19/10/2024",
-  "dataDaTese": "19/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "19/10/2024"
  },
  {
   "id": "STF-TEMA-1341",
@@ -66453,8 +66427,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "19/10/2024",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1342",
@@ -66477,8 +66450,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "19/10/2024",
-  "dataDaTese": "19/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "19/10/2024"
  },
  {
   "id": "STF-TEMA-1343",
@@ -66501,8 +66473,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "19/10/2024",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1344",
@@ -66525,8 +66496,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "26/10/2024",
-  "dataDaTese": "26/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "26/10/2024"
  },
  {
   "id": "STF-TEMA-1345",
@@ -66549,8 +66519,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "26/10/2024",
-  "dataDaTese": "26/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "26/10/2024"
  },
  {
   "id": "STF-TEMA-1346",
@@ -66573,8 +66542,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "26/10/2024",
-  "dataDaTese": "26/10/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "26/10/2024"
  },
  {
   "id": "STF-TEMA-1347",
@@ -66597,8 +66565,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "06/11/2024",
-  "dataDaTese": "06/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "06/11/2024"
  },
  {
   "id": "STF-TEMA-1348",
@@ -66621,8 +66588,7 @@
   "atualizadoEm": "2026-10-21T14:29:13.874Z",
   "anotacaoManual": "",
   "repercussaoGeral": "06/11/2024",
-  "dataDaTese": "20/10/2026",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "20/10/2026"
  },
  {
   "id": "STF-TEMA-1349",
@@ -66645,8 +66611,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "06/11/2024",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1350",
@@ -66669,8 +66634,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "06/11/2024",
-  "dataDaTese": "06/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "06/11/2024"
  },
  {
   "id": "STF-TEMA-1351",
@@ -66693,8 +66657,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "12/11/2024",
-  "dataDaTese": "12/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "12/11/2024"
  },
  {
   "id": "STF-TEMA-1352",
@@ -66719,8 +66682,7 @@
   "repercussaoGeral": "12/11/2024",
   "dataDaTese": "15/09/2025",
   "boletim": "Informativo Semanal NUGEPNAC 30 (15/09/2025 a 20/09/2025)",
-  "boletimUrl": "https://www.tjmg.jus.br/data/files/A0/47/04/BE/CA279910BFF1B3999128CCA8/Informativo%20Semanal%20Nugepnac%20-%2030%20_15-09-2025%20a%2020-09-2025_.pdf",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "boletimUrl": "https://www.tjmg.jus.br/data/files/A0/47/04/BE/CA279910BFF1B3999128CCA8/Informativo%20Semanal%20Nugepnac%20-%2030%20_15-09-2025%20a%2020-09-2025_.pdf"
  },
  {
   "id": "STF-TEMA-1353",
@@ -66743,8 +66705,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "12/11/2024",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1354",
@@ -66767,8 +66728,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "12/11/2024",
-  "dataDaTese": "12/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "12/11/2024"
  },
  {
   "id": "STF-TEMA-1355",
@@ -66791,8 +66751,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "19/11/2024",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1356",
@@ -66815,8 +66774,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "19/11/2024",
-  "dataDaTese": "19/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "19/11/2024"
  },
  {
   "id": "STF-TEMA-1357",
@@ -66839,8 +66797,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "19/11/2024",
-  "dataDaTese": "19/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "19/11/2024"
  },
  {
   "id": "STF-TEMA-1358",
@@ -66863,8 +66820,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "19/11/2024",
-  "dataDaTese": "19/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "19/11/2024"
  },
  {
   "id": "STF-TEMA-1359",
@@ -66887,8 +66843,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "19/11/2024",
-  "dataDaTese": "19/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "19/11/2024"
  },
  {
   "id": "STF-TEMA-1360",
@@ -66911,8 +66866,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "27/11/2024",
-  "dataDaTese": "27/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "27/11/2024"
  },
  {
   "id": "STF-TEMA-1362",
@@ -66935,8 +66889,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "30/11/2024",
-  "dataDaTese": "30/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "30/11/2024"
  },
  {
   "id": "STF-TEMA-1363",
@@ -66959,8 +66912,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "30/11/2024",
-  "dataDaTese": "30/11/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "30/11/2024"
  },
  {
   "id": "STF-TEMA-1364",
@@ -66983,8 +66935,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "14/12/2024",
-  "dataDaTese": "14/12/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "14/12/2024"
  },
  {
   "id": "STF-TEMA-1365",
@@ -67007,8 +66958,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "14/12/2024",
-  "dataDaTese": "14/12/2024",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "14/12/2024"
  },
  {
   "id": "STF-TEMA-1366",
@@ -67031,8 +66981,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "04/02/2025",
-  "dataDaTese": "04/02/2025",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "04/02/2025"
  },
  {
   "id": "STF-TEMA-1367",
@@ -67057,8 +67006,7 @@
   "repercussaoGeral": "04/02/2025",
   "dataDaTese": "04/02/2025",
   "boletim": "Informativo Semanal NUGEPNAC 37 (10/11/2025 a 15/11/2025)",
-  "boletimUrl": "https://www.tjmg.jus.br/data/files/30/10/56/85/E739A9109BDE57A90D08CCA8/Informativo%20Semanal%20Nugepnac%20-%2037%20_10-11-2025%20a%2015-11-2025_.pdf",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "boletimUrl": "https://www.tjmg.jus.br/data/files/30/10/56/85/E739A9109BDE57A90D08CCA8/Informativo%20Semanal%20Nugepnac%20-%2037%20_10-11-2025%20a%2015-11-2025_.pdf"
  },
  {
   "id": "STF-TEMA-1368",
@@ -67081,8 +67029,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "04/02/2025",
-  "dataDaTese": "04/02/2025",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "04/02/2025"
  },
  {
   "id": "STF-TEMA-1369",
@@ -67105,8 +67052,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "15/02/2025",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1370",
@@ -67131,8 +67077,7 @@
   "repercussaoGeral": "15/02/2025",
   "dataDaTese": "16/12/2025",
   "boletim": "Informativo Semanal NUGEPNAC 23 (27/07/2026 a 08/08/2026)",
-  "boletimUrl": "https://www.tjmg.jus.br/data/files/DB/31/BE/65/B2DEF9105C87BEF99128CCA8/Informativo%20Semanal%20Nugepnac%20-%2023%20_27-07-2026%20a%2008-08-2026_.pdf",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "boletimUrl": "https://www.tjmg.jus.br/data/files/DB/31/BE/65/B2DEF9105C87BEF99128CCA8/Informativo%20Semanal%20Nugepnac%20-%2023%20_27-07-2026%20a%2008-08-2026_.pdf"
  },
  {
   "id": "STF-TEMA-1371",
@@ -67155,8 +67100,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "15/02/2025",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1372",
@@ -67179,8 +67123,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "15/02/2025",
-  "dataDaTese": "15/02/2025",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "15/02/2025"
  },
  {
   "id": "STF-TEMA-1374",
@@ -67203,8 +67146,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "22/02/2025",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1375",
@@ -67227,8 +67169,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "22/02/2025",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1376",
@@ -67251,8 +67192,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "22/02/2025",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1377",
@@ -67275,8 +67215,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "01/03/2025",
-  "dataDaTese": "01/03/2025",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "01/03/2025"
  },
  {
   "id": "STF-TEMA-1378",
@@ -67299,8 +67238,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "01/03/2025",
-  "dataDaTese": "01/03/2025",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "01/03/2025"
  },
  {
   "id": "STF-TEMA-1379",
@@ -67323,8 +67261,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "01/03/2025",
-  "dataDaTese": "01/03/2025",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": "01/03/2025"
  },
  {
   "id": "STF-TEMA-1380",
@@ -67347,8 +67284,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "01/03/2025",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1381",
@@ -67371,8 +67307,7 @@
   "atualizadoEm": "2026-09-10T11:12:00.558Z",
   "anotacaoManual": "",
   "repercussaoGeral": "12/03/2025",
-  "dataDaTese": "",
-  "verificadoEm": "2026-11-30T22:23:35.609Z"
+  "dataDaTese": ""
  },
  {
   "id": "STF-TEMA-1382",
