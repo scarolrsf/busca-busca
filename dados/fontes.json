@@ -1,16 +1,16 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-04T10:35:23.961Z",
-  "2026-12-04T10:35:23.961Z",
+  "2026-12-04T17:52:23.243Z",
+  "2026-12-04T17:52:23.243Z",
   "Consulta concluída",
   "1494",
-  "O STJ publicou estes arquivos em 03/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "O STJ publicou estes arquivos em 04/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv"
  ],
  [
   "TJMG — IUJ",
-  "2026-12-04T10:35:46.049Z",
+  "2026-12-04T17:52:44.945Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,16 +19,16 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
+  "2026-12-04T17:53:29.002Z",
   "2026-12-04T10:35:46.050Z",
-  "2026-12-04T10:35:46.050Z",
-  "Consulta concluída",
-  "175",
-  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "Falha / cobertura pendente",
+  "0",
+  "Em 1 tentativa: A fonte respondeu HTTP 404. Resposta: Sistema RUPE ERRO! Ocorreu um erro ao executar a funcionalidade solicitada. N&uacute;mero de protocolo: 20261204145586 Caso necess&aacute;rio, contate o administrador informando o n&uacute;mero acima.",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-04T10:36:41.741Z",
+  "2026-12-04T17:53:54.960Z",
   "2026-11-18T02:50:31.686Z",
   "Falha / cobertura pendente",
   "0",
@@ -37,17 +37,17 @@
  ],
  [
   "STF — repercussão geral",
-  "2026-12-04T10:39:53.224Z",
-  "2026-12-03T11:18:51.083Z",
-  "Falha / cobertura pendente",
-  "0",
-  "Em 3 tentativas: A lista de temas do STF veio com apenas 786 linhas; a marcação de suspensão não foi aplicada.",
+  "2026-12-04T17:54:56.091Z",
+  "2026-12-04T17:54:56.091Z",
+  "Consulta concluída",
+  "1507",
+  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://portal.stf.jus.br/jurisprudenciaRepercussao/todostemas.asp"
  ],
  [
   "STF — informativos",
-  "2026-12-04T10:39:53.225Z",
-  "2026-12-04T10:39:53.225Z",
+  "2026-12-04T17:55:57.051Z",
+  "2026-12-04T17:55:57.051Z",
   "Consulta concluída",
   "1083",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
