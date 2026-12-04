@@ -1,8 +1,8 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-03T20:57:31.043Z",
-  "2026-12-03T20:57:31.043Z",
+  "2026-12-04T10:35:23.961Z",
+  "2026-12-04T10:35:23.961Z",
   "Consulta concluída",
   "1494",
   "O STJ publicou estes arquivos em 03/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -10,7 +10,7 @@
  ],
  [
   "TJMG — IUJ",
-  "2026-12-03T20:57:53.144Z",
+  "2026-12-04T10:35:46.049Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,16 +19,16 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
-  "2026-12-03T20:59:01.300Z",
-  "2026-12-03T11:16:45.202Z",
-  "Falha / cobertura pendente",
-  "0",
-  "Em 1 tentativa: A fonte respondeu HTTP 404. Resposta: Sistema RUPE ERRO! Ocorreu um erro ao executar a funcionalidade solicitada. N&uacute;mero de protocolo: 20261203170248 Caso necess&aacute;rio, contate o administrador informando o n&uacute;mero acima.",
+  "2026-12-04T10:35:46.050Z",
+  "2026-12-04T10:35:46.050Z",
+  "Consulta concluída",
+  "175",
+  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-03T20:59:22.622Z",
+  "2026-12-04T10:36:41.741Z",
   "2026-11-18T02:50:31.686Z",
   "Falha / cobertura pendente",
   "0",
@@ -37,17 +37,17 @@
  ],
  [
   "STF — repercussão geral",
-  "2026-12-03T21:01:08.643Z",
+  "2026-12-04T10:39:53.224Z",
   "2026-12-03T11:18:51.083Z",
   "Falha / cobertura pendente",
   "0",
-  "Em 3 tentativas: A tabela de temas do STF veio com apenas 446 linhas; a base anterior foi preservada.",
+  "Em 3 tentativas: A lista de temas do STF veio com apenas 786 linhas; a marcação de suspensão não foi aplicada.",
   "https://portal.stf.jus.br/jurisprudenciaRepercussao/todostemas.asp"
  ],
  [
   "STF — informativos",
-  "2026-12-03T21:01:08.643Z",
-  "2026-12-03T21:01:08.643Z",
+  "2026-12-04T10:39:53.225Z",
+  "2026-12-04T10:39:53.225Z",
   "Consulta concluída",
   "1083",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
