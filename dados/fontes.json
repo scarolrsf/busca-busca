@@ -1,8 +1,8 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-04T17:52:23.243Z",
-  "2026-12-04T17:52:23.243Z",
+  "2026-12-05T02:50:52.548Z",
+  "2026-12-05T02:50:52.548Z",
   "Consulta concluída",
   "1494",
   "O STJ publicou estes arquivos em 04/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -10,7 +10,7 @@
  ],
  [
   "TJMG — IUJ",
-  "2026-12-04T17:52:44.945Z",
+  "2026-12-05T02:51:12.693Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,16 +19,16 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
-  "2026-12-04T17:53:29.002Z",
-  "2026-12-04T10:35:46.050Z",
-  "Falha / cobertura pendente",
-  "0",
-  "Em 1 tentativa: A fonte respondeu HTTP 404. Resposta: Sistema RUPE ERRO! Ocorreu um erro ao executar a funcionalidade solicitada. N&uacute;mero de protocolo: 20261204145586 Caso necess&aacute;rio, contate o administrador informando o n&uacute;mero acima.",
+  "2026-12-05T02:51:12.694Z",
+  "2026-12-05T02:51:12.694Z",
+  "Consulta concluída",
+  "175",
+  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-04T17:53:54.960Z",
+  "2026-12-05T02:51:55.432Z",
   "2026-11-18T02:50:31.686Z",
   "Falha / cobertura pendente",
   "0",
@@ -37,8 +37,8 @@
  ],
  [
   "STF — repercussão geral",
-  "2026-12-04T17:54:56.091Z",
-  "2026-12-04T17:54:56.091Z",
+  "2026-12-05T02:51:55.433Z",
+  "2026-12-05T02:51:55.433Z",
   "Consulta concluída",
   "1507",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -46,8 +46,8 @@
  ],
  [
   "STF — informativos",
-  "2026-12-04T17:55:57.051Z",
-  "2026-12-04T17:55:57.051Z",
+  "2026-12-05T02:52:50.635Z",
+  "2026-12-05T02:52:50.635Z",
   "Consulta concluída",
   "1083",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
