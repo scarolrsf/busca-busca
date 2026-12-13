@@ -1,16 +1,16 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-12T10:57:15.326Z",
-  "2026-12-12T10:57:15.326Z",
+  "2026-12-13T01:04:04.440Z",
+  "2026-12-13T01:04:04.440Z",
   "Consulta concluída",
   "1494",
-  "O STJ publicou estes arquivos em 11/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "O STJ publicou estes arquivos em 12/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv"
  ],
  [
   "TJMG — IUJ",
-  "2026-12-12T10:57:36.066Z",
+  "2026-12-13T01:04:24.683Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,17 +19,17 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
-  "2026-12-12T10:59:34.820Z",
-  "2026-12-11T10:51:45.579Z",
-  "Falha / cobertura pendente",
-  "0",
-  "Em 3 tentativas: Paginação incompleta no RUPE: 105 de 175. Nenhum registro atualizado.",
+  "2026-12-13T01:04:24.683Z",
+  "2026-12-13T01:04:24.683Z",
+  "Consulta concluída",
+  "175",
+  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-12T10:59:34.821Z",
-  "2026-12-12T10:59:34.821Z",
+  "2026-12-13T01:04:57.336Z",
+  "2026-12-13T01:04:57.336Z",
   "Consulta concluída",
   "10",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -37,17 +37,17 @@
  ],
  [
   "STF — repercussão geral",
-  "2026-12-12T10:59:36.903Z",
-  "2026-12-12T10:59:36.903Z",
+  "2026-12-13T01:06:13.937Z",
+  "2026-12-13T01:06:13.937Z",
   "Consulta concluída",
-  "1477",
+  "1302",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://portal.stf.jus.br/jurisprudenciaRepercussao/todostemas.asp"
  ],
  [
   "STF — informativos",
-  "2026-12-12T11:00:54.449Z",
-  "2026-12-12T11:00:54.449Z",
+  "2026-12-13T01:07:24.335Z",
+  "2026-12-13T01:07:24.335Z",
   "Consulta concluída",
   "1083",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
