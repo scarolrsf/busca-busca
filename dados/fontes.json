@@ -1,8 +1,8 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-13T01:04:04.440Z",
-  "2026-12-13T01:04:04.440Z",
+  "2026-12-13T09:03:14.021Z",
+  "2026-12-13T09:03:14.021Z",
   "Consulta concluída",
   "1494",
   "O STJ publicou estes arquivos em 12/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -10,7 +10,7 @@
  ],
  [
   "TJMG — IUJ",
-  "2026-12-13T01:04:24.683Z",
+  "2026-12-13T09:03:38.628Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,17 +19,17 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
+  "2026-12-13T09:06:01.530Z",
   "2026-12-13T01:04:24.683Z",
-  "2026-12-13T01:04:24.683Z",
-  "Consulta concluída",
-  "175",
-  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "Falha / cobertura pendente",
+  "0",
+  "Em 3 tentativas: Paginação incompleta no RUPE: 100 de 175. Nenhum registro atualizado.",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-13T01:04:57.336Z",
-  "2026-12-13T01:04:57.336Z",
+  "2026-12-13T09:06:01.531Z",
+  "2026-12-13T09:06:01.531Z",
   "Consulta concluída",
   "10",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -37,17 +37,17 @@
  ],
  [
   "STF — repercussão geral",
-  "2026-12-13T01:06:13.937Z",
-  "2026-12-13T01:06:13.937Z",
+  "2026-12-13T09:06:04.791Z",
+  "2026-12-13T09:06:04.791Z",
   "Consulta concluída",
-  "1302",
+  "1059",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://portal.stf.jus.br/jurisprudenciaRepercussao/todostemas.asp"
  ],
  [
   "STF — informativos",
-  "2026-12-13T01:07:24.335Z",
-  "2026-12-13T01:07:24.335Z",
+  "2026-12-13T09:07:17.857Z",
+  "2026-12-13T09:07:17.857Z",
   "Consulta concluída",
   "1083",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
