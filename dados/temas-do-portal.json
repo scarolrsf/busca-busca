@@ -571,12 +571,12 @@
   "fonte": "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe",
   "tese": ".",
   "suspensao": "Em 08/10/2025, o Desembargador Peixoto Henriques, relator do IRDR nº 1.0000.23.138516-2/001, acolheu parcialmente os Embargos Declaratórios nº 1.0000.23.138516-2/002 para determinar \"a suspensão dos feitos, nos quais discutida a (im)prescindibilidade de prova do dano moral sofrido em decorrência da falha intermitente do fornecimento de água, isso em todas comarcas mineiras (varas, juizados especiais e turmas recursais) e em todas as Câmaras Cíveis de Direito Público deste Tribunal\". Em 09/02/2026, o Relator, determinou a \"prorrogação do prazo de suspensão por mais 180 (cento e oitenta) dias\", nos termos do art. 980, p. único, do CPC/2015.",
-  "processos": "Paradigma: 1.0000.25.250447-7/001 | Classe: 8 - Apelação Cível | Órgão Julgador: Primeira Seção | Relator: Arnaldo Maciel | Data de Admissão: 09/12/2024 | Julgado em:  | Acórdão Publicado em:  | Embargos de Declaração:  | Trânsito em Julgado:  | Data última atualização: 29/04/2026\nParadigma: 1.0000.23.138516-2/001 | Classe: 600 - IRDR - Cv | Órgão Julgador: Primeira Seção | Relator: Peixoto Henriques | Data de Admissão: 09/12/2024 | Julgado em:  | Acórdão Publicado em:  | Embargos de Declaração: 08/10/2025 | Trânsito em Julgado:  | Data última atualização: 08/10/2025",
+  "processos": "Paradigma: 1.0000.25.250447-7/001 | Classe: 8 - Apelação Cível | Órgão Julgador:  | Relator: Peixoto Henriques | Data de Admissão: 09/12/2024 | Julgado em:  | Acórdão Publicado em:  | Embargos de Declaração:  | Trânsito em Julgado:  | Data última atualização: 29/04/2026\nParadigma: 1.0000.23.138516-2/001 | Classe: 600 - IRDR - Cv | Órgão Julgador: Primeira Seção | Relator: Peixoto Henriques | Data de Admissão: 09/12/2024 | Julgado em:  | Acórdão Publicado em:  | Embargos de Declaração: 08/10/2025 | Trânsito em Julgado:  | Data última atualização: 08/10/2025",
   "julgamento": "",
   "publicacao": "",
   "transito": "",
   "anotacaoManual": "",
-  "atualizadoEm": "2026-12-15T06:30:35.756Z",
+  "atualizadoEm": "2026-12-16T09:29:28.990Z",
   "boletim": "Informativo Semanal NUGEPNAC 04 (09/02/2026 a 21/02/2026)",
   "boletimUrl": "https://www.tjmg.jus.br/data/files/6A/23/12/2B/61C8C9109341D4C90D08CCA8/Informativo%20Semanal%20Nugepnac%20-%2004%20_09-02-2026%20a%2021-02-2026_.pdf"
  },
@@ -70198,7 +70198,7 @@
   "numero": "1505",
   "questao": "Recurso extraordinário em que se discute, à luz dos artigos 1º; III; 5º; XXXIX; XL; XLV; XLVI; LIV; LV; LVII; e 93; IX, da Constituição Federal, (i) se é possível o reconhecimento da continuidade delitiva entre apropriação indébita previdenciária (art. 168-A do Código Penal) e sonegação de contribuição previdenciária (art. 337-A do Código Penal); e (ii) se a comprovação desses crimes exige dolo específico ou se basta o dolo genérico.",
   "area": "Fazenda Pública",
-  "situacao": "Em julgamento",
+  "situacao": "Não há repercussão geral (questão infraconstitucional) Analisada Preliminar de Repercussão Geral",
   "suspensao": "",
   "julgamento": "",
   "publicacao": "",
@@ -70211,7 +70211,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Reconhecimento da continuidade delitiva entre apropriação indébita previdenciária (art. 168-A do Código Penal) e sonegação de contribuição previdenciária (art. 337-A do Código Penal) e da desnecessidade de dolo específico.\nRelator: MINISTRO PRESIDENTE\nAssuntos: 10623-DIREITO PENAL | Parte Geral | Extinção da Punibilidade | Prescrição\n10621-DIREITO PENAL | Parte Geral | Aplicação da Pena\n10865-DIREITO PROCESSUAL PENAL | Ação Penal | Nulidade | Cerceamento de Defesa\n10867-DIREITO PROCESSUAL PENAL | Ação Penal | Nulidade | Ausência de Fundamentação\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "ARE 1632981",
-  "atualizadoEm": "2026-12-14T09:31:27.611Z",
+  "atualizadoEm": "2026-12-16T09:30:26.469Z",
   "anotacaoManual": ""
  },
  {
@@ -70221,7 +70221,7 @@
   "numero": "1506",
   "questao": "Recursos extraordinários em que se discute, à luz dos artigos 5°; LV; 93; IX; e 225, da Constituição Federal, se a declaração de prescrição intercorrente do auto de infração atinge também o termo de embargo, ou se tal medida estaria protegida pela imprescritibilidade da pretensão de reparação do dano ambiental.",
   "area": "Fazenda Pública",
-  "situacao": "Em julgamento",
+  "situacao": "Há repercussão geral Analisada Preliminar de Repercussão Geral",
   "suspensao": "",
   "julgamento": "",
   "publicacao": "",
@@ -70234,7 +70234,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Efeito da declaração de prescrição intercorrente do auto de infração ambiental no termo de embargo.\nRelator: MINISTRO PRESIDENTE\nAssuntos: 10023-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Atos Administrativos | Infração Administrativa | Multas e demais Sanções\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "ARE 1624730",
-  "atualizadoEm": "2026-12-14T09:31:27.611Z",
+  "atualizadoEm": "2026-12-16T09:30:26.469Z",
   "anotacaoManual": ""
  },
  {
@@ -70244,7 +70244,7 @@
   "numero": "1507",
   "questao": ": Recursos extraordinários em que se discute, à luz dos artigos 5º; I; 7º; XX; XXX; 84; IV; 87; parágrafo único; II, da Constituição Federal, a constitucionalidade dos mecanismos de transparência, de fiscalização, de correção de distorções remuneratórias e de promoção da política pública dirigida à concretização da igualdade entre mulheres e homens no âmbito das relações de trabalho, instituídos pela Lei nº 14.611/2023 e regulamentados pelo Decreto nº 11.795/2023 e pela Portaria MTE nº 3.714/2023.",
   "area": "Fazenda Pública",
-  "situacao": "Em julgamento",
+  "situacao": "Há repercussão geral com reafirmação de Jurisprudência Mérito julgado",
   "suspensao": "",
   "julgamento": "",
   "publicacao": "",
@@ -70257,7 +70257,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Constitucionalidade dos mecanismos de transparência salarial e de mitigação das desigualdades remuneratórias entre mulheres e homens, instituídos pela Lei nº 14.611/2023 e regulamentados pelo Decreto nº 11.795/2023 e pela Portaria MTE nº 3.714/2023.\nRelator: MINISTRO PRESIDENTE\nAssuntos: 14203-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Lei Geral de Proteção de Dados (LGPD) | Proteção de Dados Pessoais\n14204-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Lei Geral de Proteção de Dados (LGPD) | Privacidade\n11899-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Atos Administrativos | Ato Normativo\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "ARE 1601941",
-  "atualizadoEm": "2026-12-14T09:31:27.611Z",
+  "atualizadoEm": "2026-12-16T09:30:26.469Z",
   "anotacaoManual": ""
  },
  {
@@ -70288,7 +70288,7 @@
   "tribunal": "STF",
   "tipo": "Repercussão geral",
   "numero": "1509",
-  "questao": "Tema 1509 — o STF ainda não publicou a descrição da controvérsia.",
+  "questao": "Recurso extraordinário em que se discute, à luz dos artigos 1º; III; 5º; I; XXXV; LIV; LXXVII; e 93; IX, da Constituição Federal, (i) o alcance da garantia constitucional de acesso à justiça diante da violação de direitos fundamentais decorrente do domínio territorial exercido por organizações criminosas; e (ii) a definição de parâmetros constitucionais que permitam compatibilizar o dever estatal de assegurar a efetividade da tutela jurisdicional com o dever de resguardar direitos igualmente fundamentais de pessoas alheias à lide.",
   "area": "Fazenda Pública",
   "situacao": "Em julgamento",
   "suspensao": "",
@@ -70301,9 +70301,9 @@
   "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=7537018&numeroProcesso=1595837&classeProcesso=ARE&numeroTema=1509",
   "origem": "STF — repercussão geral",
   "pertinencia": "Possível pertinência — classificação automática ampla",
-  "observacoes": "Título: \nRelator: MINISTRO PRESIDENTE\nAssuntos: 10445-DIREITO CIVIL | Coisas | Posse | Esbulho / Turbação / Ameaça\n9986-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Garantias Constitucionais\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
+  "observacoes": "Título: Acesso à justiça diante da violação de direitos fundamentais decorrente do domínio territorial exercido por organizações criminosas.\nRelator: MINISTRO PRESIDENTE\nAssuntos: 10445-DIREITO CIVIL | Coisas | Posse | Esbulho / Turbação / Ameaça\n9986-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Garantias Constitucionais\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "ARE 1595837",
-  "atualizadoEm": "2026-12-14T09:31:27.611Z",
+  "atualizadoEm": "2026-12-16T09:30:26.469Z",
   "anotacaoManual": ""
  },
  {

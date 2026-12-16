@@ -1,8 +1,8 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-16T04:15:00.961Z",
-  "2026-12-16T04:15:00.961Z",
+  "2026-12-16T09:28:28.306Z",
+  "2026-12-16T09:28:28.306Z",
   "Consulta concluída",
   "1494",
   "O STJ publicou estes arquivos em 15/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -10,7 +10,7 @@
  ],
  [
   "TJMG — IUJ",
-  "2026-12-16T04:15:22.955Z",
+  "2026-12-16T09:28:49.910Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,38 +19,38 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
-  "2026-12-16T04:17:24.370Z",
-  "2026-12-15T06:29:44.355Z",
-  "Falha / cobertura pendente",
-  "0",
-  "Em 3 tentativas: Falha de rede ao consultar a fonte, em 3 tentativas: curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0\n",
+  "2026-12-16T09:28:49.911Z",
+  "2026-12-16T09:28:49.911Z",
+  "Consulta concluída",
+  "175",
+  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-16T04:17:25.008Z",
+  "2026-12-16T09:29:52.505Z",
   "2026-12-15T15:23:22.050Z",
   "Falha / cobertura pendente",
   "0",
-  "Em 1 tentativa: A fonte respondeu HTTP 403. Resposta: oops! P&aacute;gina n&atilde;o encontrada. Verifique se o endere&ccedil;o digitado est&aacute; correto ou clique para acessar a p&aacute;gina inicial do STJ. Se desejar, entre em contato com o nosso s A segunda via remota também não trouxe: API HTTP 403.",
+  "Em 3 tentativas: Destaque STJ incompleto: 023150",
   "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo"
  ],
  [
   "STF — repercussão geral",
-  "2026-12-16T04:17:25.448Z",
-  "2026-12-15T15:23:27.188Z",
-  "Falha / cobertura pendente",
-  "0",
-  "Em 1 tentativa: A fonte respondeu HTTP 403. Resposta: 403 Forbidden A segunda via remota também não trouxe: API HTTP 403.",
+  "2026-12-16T09:29:52.506Z",
+  "2026-12-16T09:29:52.506Z",
+  "Consulta concluída",
+  "1510",
+  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://portal.stf.jus.br/jurisprudenciaRepercussao/todostemas.asp"
  ],
  [
   "STF — informativos",
-  "2026-12-16T04:17:25.712Z",
-  "2026-12-15T15:24:46.288Z",
-  "Falha / cobertura pendente",
-  "0",
-  "Em 1 tentativa: A fonte respondeu HTTP 403. Resposta: 403 Forbidden A segunda via remota também não trouxe: API HTTP 403.",
+  "2026-12-16T09:30:26.553Z",
+  "2026-12-16T09:30:26.553Z",
+  "Consulta concluída",
+  "1088",
+  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://portal.stf.jus.br/textos/verTexto.asp?servico=informativoSTF"
  ]
 ]
