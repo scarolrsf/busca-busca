@@ -1,16 +1,16 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-17T01:44:40.779Z",
-  "2026-12-17T01:44:40.779Z",
+  "2026-12-17T15:43:39.785Z",
+  "2026-12-17T15:43:39.785Z",
   "Consulta concluída",
   "1494",
-  "O STJ publicou estes arquivos em 16/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "O STJ publicou estes arquivos em 17/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv"
  ],
  [
   "TJMG — IUJ",
-  "2026-12-17T01:44:59.427Z",
+  "2026-12-17T15:43:59.594Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,16 +19,16 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
-  "2026-12-17T01:47:04.562Z",
+  "2026-12-17T15:46:06.913Z",
   "2026-12-16T19:24:28.073Z",
   "Falha / cobertura pendente",
   "0",
-  "Em 3 tentativas: Falha de rede ao consultar a fonte, em 3 tentativas: curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0\n",
+  "Em 3 tentativas: Paginação incompleta no RUPE: 80 de 175. Nenhum registro atualizado.",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-17T01:47:28.803Z",
+  "2026-12-17T15:46:34.232Z",
   "2026-12-15T15:23:22.050Z",
   "Falha / cobertura pendente",
   "0",
@@ -37,8 +37,8 @@
  ],
  [
   "STF — repercussão geral",
-  "2026-12-17T01:47:35.143Z",
-  "2026-12-17T01:47:35.143Z",
+  "2026-12-17T15:46:34.232Z",
+  "2026-12-17T15:46:34.232Z",
   "Consulta concluída",
   "1510",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -46,8 +46,8 @@
  ],
  [
   "STF — informativos",
-  "2026-12-17T01:48:03.989Z",
-  "2026-12-17T01:48:03.989Z",
+  "2026-12-17T15:47:02.501Z",
+  "2026-12-17T15:47:02.501Z",
   "Consulta concluída",
   "1088",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
