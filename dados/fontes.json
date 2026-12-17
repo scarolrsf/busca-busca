@@ -1,8 +1,8 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-16T19:24:08.409Z",
-  "2026-12-16T19:24:08.409Z",
+  "2026-12-17T01:44:40.779Z",
+  "2026-12-17T01:44:40.779Z",
   "Consulta concluída",
   "1494",
   "O STJ publicou estes arquivos em 16/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -10,7 +10,7 @@
  ],
  [
   "TJMG — IUJ",
-  "2026-12-16T19:24:28.072Z",
+  "2026-12-17T01:44:59.427Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,16 +19,16 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
+  "2026-12-17T01:47:04.562Z",
   "2026-12-16T19:24:28.073Z",
-  "2026-12-16T19:24:28.073Z",
-  "Consulta concluída",
-  "175",
-  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "Falha / cobertura pendente",
+  "0",
+  "Em 3 tentativas: Falha de rede ao consultar a fonte, em 3 tentativas: curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0\n",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-16T19:25:31.749Z",
+  "2026-12-17T01:47:28.803Z",
   "2026-12-15T15:23:22.050Z",
   "Falha / cobertura pendente",
   "0",
@@ -37,17 +37,17 @@
  ],
  [
   "STF — repercussão geral",
-  "2026-12-16T19:26:53.191Z",
-  "2026-12-16T09:29:52.506Z",
-  "Falha / cobertura pendente",
-  "0",
-  "Em 3 tentativas: Tabela \"Todos os temas\" não localizada na página do STF.",
+  "2026-12-17T01:47:35.143Z",
+  "2026-12-17T01:47:35.143Z",
+  "Consulta concluída",
+  "1510",
+  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://portal.stf.jus.br/jurisprudenciaRepercussao/todostemas.asp"
  ],
  [
   "STF — informativos",
-  "2026-12-16T19:26:53.192Z",
-  "2026-12-16T19:26:53.192Z",
+  "2026-12-17T01:48:03.989Z",
+  "2026-12-17T01:48:03.989Z",
   "Consulta concluída",
   "1088",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
