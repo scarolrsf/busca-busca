@@ -70198,7 +70198,7 @@
   "numero": "1505",
   "questao": "Recurso extraordinário em que se discute, à luz dos artigos 1º; III; 5º; XXXIX; XL; XLV; XLVI; LIV; LV; LVII; e 93; IX, da Constituição Federal, (i) se é possível o reconhecimento da continuidade delitiva entre apropriação indébita previdenciária (art. 168-A do Código Penal) e sonegação de contribuição previdenciária (art. 337-A do Código Penal); e (ii) se a comprovação desses crimes exige dolo específico ou se basta o dolo genérico.",
   "area": "Fazenda Pública",
-  "situacao": "Não há repercussão geral (questão infraconstitucional) Analisada Preliminar de Repercussão Geral",
+  "situacao": "Não há repercussão geral (questão infraconstitucional) Acórdão de Repercussão Geral publicado",
   "suspensao": "",
   "julgamento": "",
   "publicacao": "",
@@ -70211,7 +70211,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Reconhecimento da continuidade delitiva entre apropriação indébita previdenciária (art. 168-A do Código Penal) e sonegação de contribuição previdenciária (art. 337-A do Código Penal) e da desnecessidade de dolo específico.\nRelator: MINISTRO PRESIDENTE\nAssuntos: 10623-DIREITO PENAL | Parte Geral | Extinção da Punibilidade | Prescrição\n10621-DIREITO PENAL | Parte Geral | Aplicação da Pena\n10865-DIREITO PROCESSUAL PENAL | Ação Penal | Nulidade | Cerceamento de Defesa\n10867-DIREITO PROCESSUAL PENAL | Ação Penal | Nulidade | Ausência de Fundamentação\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "ARE 1632981",
-  "atualizadoEm": "2026-12-16T09:30:26.469Z",
+  "atualizadoEm": "2026-12-18T15:45:57.379Z",
   "anotacaoManual": ""
  },
  {
@@ -70244,7 +70244,7 @@
   "numero": "1507",
   "questao": ": Recursos extraordinários em que se discute, à luz dos artigos 5º; I; 7º; XX; XXX; 84; IV; 87; parágrafo único; II, da Constituição Federal, a constitucionalidade dos mecanismos de transparência, de fiscalização, de correção de distorções remuneratórias e de promoção da política pública dirigida à concretização da igualdade entre mulheres e homens no âmbito das relações de trabalho, instituídos pela Lei nº 14.611/2023 e regulamentados pelo Decreto nº 11.795/2023 e pela Portaria MTE nº 3.714/2023.",
   "area": "Fazenda Pública",
-  "situacao": "Há repercussão geral com reafirmação de Jurisprudência Mérito julgado",
+  "situacao": "Há repercussão geral com reafirmação de Jurisprudência Acórdão de mérito publicado",
   "suspensao": "",
   "julgamento": "",
   "publicacao": "",
@@ -70257,7 +70257,7 @@
   "pertinencia": "Possível pertinência — classificação automática ampla",
   "observacoes": "Título: Constitucionalidade dos mecanismos de transparência salarial e de mitigação das desigualdades remuneratórias entre mulheres e homens, instituídos pela Lei nº 14.611/2023 e regulamentados pelo Decreto nº 11.795/2023 e pela Portaria MTE nº 3.714/2023.\nRelator: MINISTRO PRESIDENTE\nAssuntos: 14203-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Lei Geral de Proteção de Dados (LGPD) | Proteção de Dados Pessoais\n14204-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Lei Geral de Proteção de Dados (LGPD) | Privacidade\n11899-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Atos Administrativos | Ato Normativo\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
   "processos": "ARE 1601941",
-  "atualizadoEm": "2026-12-16T09:30:26.469Z",
+  "atualizadoEm": "2026-12-18T15:45:57.379Z",
   "anotacaoManual": ""
  },
  {
@@ -70328,5 +70328,27 @@
   "processos": "ARE 1610544",
   "atualizadoEm": "2026-12-17T01:48:03.871Z",
   "anotacaoManual": ""
+ },
+ {
+  "id": "STF-TEMA-1511",
+  "tribunal": "STF",
+  "tipo": "Repercussão geral",
+  "numero": "1511",
+  "questao": "Tema 1511 — o STF ainda não publicou a descrição da controvérsia.",
+  "area": "Cível",
+  "situacao": "Em julgamento",
+  "suspensao": "",
+  "julgamento": "",
+  "publicacao": "",
+  "transito": "",
+  "repercussaoGeral": "",
+  "dataDaTese": "",
+  "tese": "",
+  "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=7763640&numeroProcesso=1636795&classeProcesso=ARE&numeroTema=1511",
+  "origem": "STF — repercussão geral",
+  "pertinencia": "Possível pertinência — classificação automática ampla",
+  "observacoes": "Título: \nRelator: MINISTRO PRESIDENTE\nAssuntos: 15048-DIREITO DO CONSUMIDOR | Superendividamento\nO portal do STF não publica o alcance da suspensão em formato legível por programa; quando houver suspensão nacional, confira no painel de Suspensão Nacional.",
+  "processos": "ARE 1636795",
+  "atualizadoEm": "2026-12-18T15:45:57.379Z"
  }
 ]
