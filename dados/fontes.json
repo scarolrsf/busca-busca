@@ -1,16 +1,16 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-22T02:37:02.871Z",
-  "2026-12-22T02:37:02.871Z",
+  "2026-12-22T16:37:22.892Z",
+  "2026-12-22T16:37:22.892Z",
   "Consulta concluída",
-  "1494",
-  "O STJ publicou estes arquivos em 21/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "1492",
+  "O STJ publicou estes arquivos em 22/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv"
  ],
  [
   "TJMG — IUJ",
-  "2026-12-22T02:37:23.433Z",
+  "2026-12-22T16:37:45.149Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,16 +19,16 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
-  "2026-12-22T02:39:04.632Z",
-  "2026-12-21T18:50:00.494Z",
-  "Falha / cobertura pendente",
-  "0",
-  "Em 3 tentativas: Paginação incompleta no RUPE: 100 de 175. Nenhum registro atualizado.",
+  "2026-12-22T16:37:45.150Z",
+  "2026-12-22T16:37:45.150Z",
+  "Consulta concluída",
+  "175",
+  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-22T02:39:24.805Z",
+  "2026-12-22T16:38:44.776Z",
   "2026-12-15T15:23:22.050Z",
   "Falha / cobertura pendente",
   "0",
@@ -37,8 +37,8 @@
  ],
  [
   "STF — repercussão geral",
-  "2026-12-22T02:39:24.805Z",
-  "2026-12-22T02:39:24.805Z",
+  "2026-12-22T16:38:50.927Z",
+  "2026-12-22T16:38:50.927Z",
   "Consulta concluída",
   "1511",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -46,8 +46,8 @@
  ],
  [
   "STF — informativos",
-  "2026-12-22T02:39:51.062Z",
-  "2026-12-22T02:39:51.062Z",
+  "2026-12-22T16:39:17.134Z",
+  "2026-12-22T16:39:17.134Z",
   "Consulta concluída",
   "1093",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
