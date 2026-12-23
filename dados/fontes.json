@@ -1,8 +1,8 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-22T16:37:22.892Z",
-  "2026-12-22T16:37:22.892Z",
+  "2026-12-23T01:13:11.707Z",
+  "2026-12-23T01:13:11.707Z",
   "Consulta concluída",
   "1492",
   "O STJ publicou estes arquivos em 22/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -10,7 +10,7 @@
  ],
  [
   "TJMG — IUJ",
-  "2026-12-22T16:37:45.149Z",
+  "2026-12-23T01:13:30.362Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,16 +19,16 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
+  "2026-12-23T01:15:29.780Z",
   "2026-12-22T16:37:45.150Z",
-  "2026-12-22T16:37:45.150Z",
-  "Consulta concluída",
-  "175",
-  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "Falha / cobertura pendente",
+  "0",
+  "Em 3 tentativas: Falha de rede ao consultar a fonte, em 3 tentativas: curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0\n",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-22T16:38:44.776Z",
+  "2026-12-23T01:15:57.721Z",
   "2026-12-15T15:23:22.050Z",
   "Falha / cobertura pendente",
   "0",
@@ -37,17 +37,17 @@
  ],
  [
   "STF — repercussão geral",
+  "2026-12-23T01:16:15.680Z",
   "2026-12-22T16:38:50.927Z",
-  "2026-12-22T16:38:50.927Z",
-  "Consulta concluída",
-  "1511",
-  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "Falha / cobertura pendente",
+  "0",
+  "Em 3 tentativas: Tabela \"Todos os temas\" não localizada na página do STF.",
   "https://portal.stf.jus.br/jurisprudenciaRepercussao/todostemas.asp"
  ],
  [
   "STF — informativos",
-  "2026-12-22T16:39:17.134Z",
-  "2026-12-22T16:39:17.134Z",
+  "2026-12-23T01:16:15.681Z",
+  "2026-12-23T01:16:15.681Z",
   "Consulta concluída",
   "1093",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
