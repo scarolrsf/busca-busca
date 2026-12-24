@@ -1,8 +1,8 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-23T16:28:11.602Z",
-  "2026-12-23T16:28:11.602Z",
+  "2026-12-24T01:18:58.960Z",
+  "2026-12-24T01:18:58.960Z",
   "Consulta concluída",
   "1492",
   "O STJ publicou estes arquivos em 23/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -10,7 +10,7 @@
  ],
  [
   "TJMG — IUJ",
-  "2026-12-23T16:28:31.004Z",
+  "2026-12-24T01:19:17.392Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,16 +19,16 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
+  "2026-12-24T01:20:57.894Z",
   "2026-12-23T16:28:31.005Z",
-  "2026-12-23T16:28:31.005Z",
-  "Consulta concluída",
-  "175",
-  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "Falha / cobertura pendente",
+  "0",
+  "Em 3 tentativas: Falha de rede ao consultar a fonte, em 3 tentativas: curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0\n",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-23T16:29:19.842Z",
+  "2026-12-24T01:21:26.529Z",
   "2026-12-15T15:23:22.050Z",
   "Falha / cobertura pendente",
   "0",
@@ -37,8 +37,8 @@
  ],
  [
   "STF — repercussão geral",
-  "2026-12-23T16:29:25.738Z",
-  "2026-12-23T16:29:25.738Z",
+  "2026-12-24T01:21:26.530Z",
+  "2026-12-24T01:21:26.530Z",
   "Consulta concluída",
   "1511",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -46,8 +46,8 @@
  ],
  [
   "STF — informativos",
-  "2026-12-23T16:29:52.198Z",
-  "2026-12-23T16:29:52.198Z",
+  "2026-12-24T01:21:52.899Z",
+  "2026-12-24T01:21:52.899Z",
   "Consulta concluída",
   "1093",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
