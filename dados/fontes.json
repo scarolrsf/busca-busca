@@ -1,8 +1,8 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-25T01:12:50.733Z",
-  "2026-12-25T01:12:50.733Z",
+  "2026-12-25T16:26:28.283Z",
+  "2026-12-25T16:26:28.283Z",
   "Consulta concluída",
   "1492",
   "O STJ publicou estes arquivos em 24/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -10,7 +10,7 @@
  ],
  [
   "TJMG — IUJ",
-  "2026-12-25T01:13:11.152Z",
+  "2026-12-25T16:26:47.671Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,26 +19,26 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
+  "2026-12-25T16:29:14.295Z",
   "2026-12-25T01:13:11.153Z",
-  "2026-12-25T01:13:11.153Z",
-  "Consulta concluída",
-  "175",
-  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "Falha / cobertura pendente",
+  "0",
+  "Em 3 tentativas: Paginação incompleta no RUPE: 60 de 175. Nenhum registro atualizado.",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-25T01:14:13.708Z",
+  "2026-12-25T16:29:14.694Z",
   "2026-12-15T15:23:22.050Z",
   "Falha / cobertura pendente",
   "0",
-  "Em 3 tentativas: Destaque STJ incompleto: 023150",
+  "Em 1 tentativa: A fonte respondeu HTTP 403. Resposta: oops! P&aacute;gina n&atilde;o encontrada. Verifique se o endere&ccedil;o digitado est&aacute; correto ou clique para acessar a p&aacute;gina inicial do STJ. Se desejar, entre em contato com o nosso s A segunda via remota também não trouxe: API HTTP 403.",
   "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo"
  ],
  [
   "STF — repercussão geral",
-  "2026-12-25T01:14:13.708Z",
-  "2026-12-25T01:14:13.708Z",
+  "2026-12-25T16:29:14.694Z",
+  "2026-12-25T16:29:14.694Z",
   "Consulta concluída",
   "1511",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -46,8 +46,8 @@
  ],
  [
   "STF — informativos",
-  "2026-12-25T01:14:47.996Z",
-  "2026-12-25T01:14:47.996Z",
+  "2026-12-25T16:29:44.666Z",
+  "2026-12-25T16:29:44.666Z",
   "Consulta concluída",
   "1093",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
