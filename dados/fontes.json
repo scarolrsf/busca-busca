@@ -1,16 +1,16 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-29T03:34:53.665Z",
-  "2026-12-29T03:34:53.665Z",
+  "2026-12-29T17:05:46.471Z",
+  "2026-12-29T17:05:46.471Z",
   "Consulta concluída",
   "1492",
-  "O STJ publicou estes arquivos em 28/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "O STJ publicou estes arquivos em 29/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv"
  ],
  [
   "TJMG — IUJ",
-  "2026-12-29T03:35:12.363Z",
+  "2026-12-29T17:06:06.516Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,16 +19,16 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
-  "2026-12-29T03:37:09.457Z",
-  "2026-12-28T00:52:56.956Z",
-  "Falha / cobertura pendente",
-  "0",
-  "Em 3 tentativas: Falha de rede ao consultar a fonte, em 3 tentativas: curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0\n",
+  "2026-12-29T17:06:06.554Z",
+  "2026-12-29T17:06:06.554Z",
+  "Consulta concluída",
+  "175",
+  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-29T03:37:30.012Z",
+  "2026-12-29T17:06:58.651Z",
   "2026-12-15T15:23:22.050Z",
   "Falha / cobertura pendente",
   "0",
@@ -37,8 +37,8 @@
  ],
  [
   "STF — repercussão geral",
-  "2026-12-29T03:37:45.347Z",
-  "2026-12-29T03:37:45.347Z",
+  "2026-12-29T17:06:58.652Z",
+  "2026-12-29T17:06:58.652Z",
   "Consulta concluída",
   "1511",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -46,8 +46,8 @@
  ],
  [
   "STF — informativos",
-  "2026-12-29T03:38:13.499Z",
-  "2026-12-29T03:38:13.499Z",
+  "2026-12-29T17:07:28.553Z",
+  "2026-12-29T17:07:28.553Z",
   "Consulta concluída",
   "1093",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
