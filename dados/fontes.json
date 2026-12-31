@@ -1,8 +1,8 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-30T18:56:58.572Z",
-  "2026-12-30T18:56:58.572Z",
+  "2026-12-31T01:36:33.942Z",
+  "2026-12-31T01:36:33.942Z",
   "Consulta concluída",
   "1492",
   "O STJ publicou estes arquivos em 30/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -10,7 +10,7 @@
  ],
  [
   "TJMG — IUJ",
-  "2026-12-30T18:57:17.386Z",
+  "2026-12-31T01:36:53.216Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,26 +19,26 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
-  "2026-12-30T18:59:25.719Z",
+  "2026-12-31T01:39:31.050Z",
   "2026-12-29T17:06:06.554Z",
   "Falha / cobertura pendente",
   "0",
-  "Em 3 tentativas: Paginação incompleta no RUPE: 85 de 175. Nenhum registro atualizado.",
+  "Em 3 tentativas: Falha de rede ao consultar a fonte, em 3 tentativas: curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0\n",
   "https://rupe.tjmg.jus.br/rupe/justica/publico/bnpr/consultarIrdrIacAdmitidos.rupe"
  ],
  [
   "STJ — informativos",
-  "2026-12-30T18:59:49.959Z",
+  "2026-12-31T01:39:31.668Z",
   "2026-12-15T15:23:22.050Z",
   "Falha / cobertura pendente",
   "0",
-  "Em 3 tentativas: Destaque STJ incompleto: 023150",
+  "Em 1 tentativa: A fonte respondeu HTTP 403. Resposta: oops! P&aacute;gina n&atilde;o encontrada. Verifique se o endere&ccedil;o digitado est&aacute; correto ou clique para acessar a p&aacute;gina inicial do STJ. Se desejar, entre em contato com o nosso s A segunda via remota também não trouxe: API HTTP 403.",
   "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo"
  ],
  [
   "STF — repercussão geral",
-  "2026-12-30T18:59:49.960Z",
-  "2026-12-30T18:59:49.960Z",
+  "2026-12-31T01:39:45.824Z",
+  "2026-12-31T01:39:45.824Z",
   "Consulta concluída",
   "1511",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
@@ -46,8 +46,8 @@
  ],
  [
   "STF — informativos",
-  "2026-12-30T19:00:16.638Z",
-  "2026-12-30T19:00:16.638Z",
+  "2026-12-31T01:40:17.262Z",
+  "2026-12-31T01:40:17.262Z",
   "Consulta concluída",
   "1093",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
