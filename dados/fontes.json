@@ -1,16 +1,16 @@
 [
  [
   "STJ — temas e processos",
-  "2026-12-31T17:05:25.070Z",
-  "2026-12-31T17:05:25.070Z",
+  "2027-01-01T01:50:41.225Z",
+  "2027-01-01T01:50:41.225Z",
   "Consulta concluída",
   "1492",
-  "O STJ publicou estes arquivos em 30/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "O STJ publicou estes arquivos em 31/12/2026. Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
   "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv"
  ],
  [
   "TJMG — IUJ",
-  "2026-12-31T17:05:45.190Z",
+  "2027-01-01T01:50:59.794Z",
   "2026-11-11T01:10:39.811Z",
   "Falha / cobertura pendente",
   "0",
@@ -19,7 +19,7 @@
  ],
  [
   "TJMG — IRDR, IAC e GR",
-  "2026-12-31T17:07:32.419Z",
+  "2027-01-01T01:52:31.231Z",
   "2026-12-29T17:06:06.554Z",
   "Falha / cobertura pendente",
   "0",
@@ -28,7 +28,7 @@
  ],
  [
   "STJ — informativos",
-  "2026-12-31T17:07:54.533Z",
+  "2027-01-01T01:52:55.943Z",
   "2026-12-15T15:23:22.050Z",
   "Falha / cobertura pendente",
   "0",
@@ -37,17 +37,17 @@
  ],
  [
   "STF — repercussão geral",
+  "2027-01-01T01:54:39.619Z",
   "2026-12-31T17:08:10.644Z",
-  "2026-12-31T17:08:10.644Z",
-  "Consulta concluída",
-  "1511",
-  "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
+  "Falha / cobertura pendente",
+  "0",
+  "Em 3 tentativas: A lista de temas do STF veio com apenas 0 linhas; a marcação de suspensão não foi aplicada.",
   "https://portal.stf.jus.br/jurisprudenciaRepercussao/todostemas.asp"
  ],
  [
   "STF — informativos",
-  "2026-12-31T17:08:45.280Z",
-  "2026-12-31T17:08:45.280Z",
+  "2027-01-01T01:54:39.620Z",
+  "2027-01-01T01:54:39.620Z",
   "Consulta concluída",
   "1093",
   "Dados reconhecidos e comparados com a base. A consulta não certifica a completude da fonte.",
